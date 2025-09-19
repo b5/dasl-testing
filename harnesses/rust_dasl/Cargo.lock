@@ -140,8 +140,9 @@ dependencies = [
 
 [[package]]
 name = "dasl"
-version = "0.1.0"
-source = "git+https://github.com/n0-computer/dasl.git?branch=main#e25468e300e16d491461ee9c2082cf8ebb9b7d26"
+version = "0.2.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "b59666035a4386b0fd272bd78da4cbc3ccb558941e97579ab00f0eb4639f2a49"
 dependencies = [
  "blake3",
  "cbor4ii",
@@ -567,7 +568,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "test_n0_dasl"
+name = "test_rust_dasl"
 version = "0.1.0"
 dependencies = [
  "built",

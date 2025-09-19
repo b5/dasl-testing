@@ -150,12 +150,12 @@ fn roundtrip(b: &[u8]) -> Result<Vec<u8>, String> {
     // Decode using dag-cbor
     let cursor = Cursor::new(b);
     let obj: Value =
-        dasl::drisl::from_reader(cursor).map_err(|e| format!("n0_dasl decode error: {}", e))?;
+        dasl::drisl::from_reader(cursor).map_err(|e| format!("rust_dasl decode error: {}", e))?;
 
     // Encode back using dag-cbor
     let mut output = Vec::new();
     dasl::drisl::to_writer(&mut output, &obj)
-        .map_err(|e| format!("n0_dasl encode error: {}", e))?;
+        .map_err(|e| format!("rust_dasl encode error: {}", e))?;
 
     Ok(output)
 }
